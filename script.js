@@ -72,3 +72,35 @@ document.querySelectorAll('[data-xsec]').forEach(root=>{
   }),{threshold:.5});
   vids.forEach(v=>vo.observe(v));
 })();
+
+// Mini Tesla: jump nav (hero buttons + sticky bar that follows the page and tracks the section)
+(function(){
+  const hero=document.querySelector('.jump');
+  if(!hero) return;
+  const hdr=document.querySelector('header');
+  const setH=()=>document.documentElement.style.setProperty('--hdr-h',(hdr?hdr.offsetHeight:76)+'px');
+  setH(); addEventListener('resize',setH);
+
+  const bar=document.createElement('nav');
+  bar.className='jump-bar'; bar.setAttribute('aria-label','Page sections');
+  const copy=hero.cloneNode(true); copy.removeAttribute('aria-label');
+  bar.appendChild(copy); document.body.appendChild(bar);
+
+  // highlight the section currently on screen
+  const links=[...copy.querySelectorAll('a[href^="#"]')];
+  const items=links.map(a=>({a,el:document.getElementById(a.getAttribute('href').slice(1))})).filter(x=>x.el);
+  let current=null;
+  const spy=()=>{
+    // show the bar once the hero buttons have scrolled up behind the site header
+    bar.classList.toggle('show',hero.getBoundingClientRect().bottom<((hdr&&hdr.offsetHeight)||76));
+    const y=innerHeight*0.4; let hit=null;
+    items.forEach(x=>{ if(x.el.getBoundingClientRect().top<=y) hit=x; });
+    if(hit===current) return;
+    current=hit;
+    items.forEach(x=>{ const on=x===hit; x.a.classList.toggle('active',on); on?x.a.setAttribute('aria-current','true'):x.a.removeAttribute('aria-current'); });
+    if(hit&&copy.scrollWidth>copy.clientWidth){
+      copy.scrollTo({left:hit.a.offsetLeft-copy.clientWidth/2+hit.a.offsetWidth/2,behavior:'smooth'});
+    }
+  };
+  addEventListener('scroll',spy,{passive:true}); addEventListener('resize',spy); addEventListener('load',spy); spy();
+})();
