@@ -409,6 +409,44 @@
   </div>
 </section>
 
+<!-- SIMULATION -->
+<section class="mt-section">
+  <div class="wrap">
+    <p class="eyebrow reveal">Simulation · In Progress</p>
+    <h2 class="mt-h reveal">The robot, in simulation.</h2>
+    <p class="mt-sub reveal">While the hardware gets built, the full robot already runs in simulation: Gazebo Sim for the world and physics, and RViz to see every sensor the robot carries.</p>
+
+    <div class="elec">
+      <div class="elec-text reveal">
+        <div class="goal-num">01 · Gazebo</div>
+        <h3>Mini Tesla in a test arena.</h3>
+        <p>The robot model drops into a <strong>test arena</strong> in Gazebo Sim, with walls, a box, a pillar, and a low box to drive around, so behavior can be tested before changes go to the hardware.</p>
+      </div>
+      <figure class="cad-fig light reveal">
+        <a href="assets/images/mini-tesla-sim-gazebo.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/images/mini-tesla-sim-gazebo.jpg" width="1128" height="902" alt="Gazebo Sim test arena with the Mini Tesla robot, a red box, and a yellow low box" loading="lazy"></a>
+        <figcaption><b>Gazebo Sim</b> — the mini_tesla robot in the test arena.</figcaption>
+      </figure>
+    </div>
+
+    <div class="elec flip">
+      <div class="elec-text reveal">
+        <div class="goal-num">02 · RViz</div>
+        <h3>Every sensor, live.</h3>
+        <p>The simulated robot carries a <strong>Velodyne LiDAR</strong>, the <strong>iPhone as an RGB-D depth camera</strong>, <strong>eight ToF sensors</strong>, a <strong>front radar</strong>, and an <strong>IMU</strong>.</p>
+        <p>RViz shows what each one sees: the LiDAR scan sweeping the arena wall and obstacles, the iPhone's camera view, and a detection cone for every ToF sensor.</p>
+        <div class="tags" style="margin-top:6px">
+          <span class="tag">velodyne lidar</span><span class="tag">iphone rgb-d camera</span><span class="tag">8× tof</span>
+          <span class="tag">front radar</span><span class="tag">imu</span><span class="tag">ros 2</span><span class="tag">gazebo sim</span><span class="tag">rviz</span>
+        </div>
+      </div>
+      <figure class="cad-fig reveal">
+        <a href="assets/images/mini-tesla-sim-rviz.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/images/mini-tesla-sim-rviz.jpg" width="1400" height="1120" alt="RViz showing the iPhone camera view, the sensor display list, a LiDAR point cloud, and ToF detection cones around the robot" loading="lazy"></a>
+        <figcaption><b>RViz</b> — LiDAR scan, iPhone camera view, and ToF cones, with every sensor stream toggleable in the Displays panel.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- CURRENT DEVELOPMENT -->
 <section class="mt-section">
   <div class="wrap">
