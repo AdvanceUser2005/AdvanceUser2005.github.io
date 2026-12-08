@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..800;1,14..32,300..800&display=swap" rel="stylesheet">
 <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
-<link rel="stylesheet" href="styles.css?v=12070007">
+<link rel="stylesheet" href="styles.css?v=12081412">
 </head>
 <body>
 
@@ -53,6 +53,7 @@
       <a href="#hardware">Hardware</a>
       <a href="#electronics">Electronics</a>
       <a href="#simulation">Simulation</a>
+      <a href="#arm">Arm research</a>
       <a href="#next-steps">Next steps</a>
     </nav>
     <div class="dhero reveal">
@@ -456,6 +457,52 @@
   </div>
 </section>
 
+<!-- ARM RESEARCH -->
+<section class="mt-section" id="arm">
+  <div class="wrap">
+    <p class="eyebrow reveal">Arm Research · Simulation Only</p>
+    <h2 class="mt-h reveal">Giving it an arm.</h2>
+    <p class="mt-sub reveal">A research branch of Mini Tesla: what if the platform could reach out and handle things, not just drive around them? For now the arm work is in <strong>simulation only</strong>. No physical arm has been built.</p>
+
+    <div class="elec">
+      <div class="elec-text reveal">
+        <div class="goal-num">01 · The concept</div>
+        <h3>A mobile base that can reach.</h3>
+        <p>The arm mounts on the <strong>top deck</strong> of the Mini Tesla chassis: a multi-joint arm with geared joints and a two-finger gripper, placed to reach past the front of the robot.</p>
+        <p>The current work is on the <strong>simulation</strong> side. The images here are CAD renders of the arm on the robot, not photos of hardware.</p>
+      </div>
+      <figure class="cad-fig reveal">
+        <a href="assets/images/mini-tesla-arm-reach.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/images/mini-tesla-arm-reach.jpg" width="1400" height="974" alt="CAD render of Mini Tesla with the robot arm reaching down in front of the chassis" loading="lazy"></a>
+        <figcaption><b>Reaching pose</b> — the gripper brought down ahead of the front sensors.</figcaption>
+      </figure>
+    </div>
+
+    <div class="arm-pair">
+      <figure class="cad-fig reveal">
+        <a href="assets/images/mini-tesla-arm-side-folded.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/images/mini-tesla-arm-side-folded.jpg" width="1400" height="1050" alt="Side view CAD render of the arm folded on top of the chassis" loading="lazy"></a>
+        <figcaption><b>Folded</b> — tucked over the deck.</figcaption>
+      </figure>
+      <figure class="cad-fig reveal">
+        <a href="assets/images/mini-tesla-arm-side-extended.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/images/mini-tesla-arm-side-extended.jpg" width="1400" height="1050" alt="Side view CAD render of the arm extended past the front of the chassis" loading="lazy"></a>
+        <figcaption><b>Extended</b> — reaching to ground level in front.</figcaption>
+      </figure>
+      <figure class="cad-fig reveal">
+        <a href="assets/images/mini-tesla-arm-front-folded.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/images/mini-tesla-arm-front-folded.jpg" width="1400" height="1050" alt="Front three-quarter CAD render with the arm folded behind the depth camera" loading="lazy"></a>
+        <figcaption><b>Front view, folded</b> — the arm sits behind the camera mount.</figcaption>
+      </figure>
+      <figure class="cad-fig reveal">
+        <a href="assets/images/mini-tesla-arm-rear-raised.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/images/mini-tesla-arm-rear-raised.jpg" width="1400" height="1050" alt="Rear three-quarter CAD render with the arm raised" loading="lazy"></a>
+        <figcaption><b>Rear view, raised</b> — the arm mount on the top deck.</figcaption>
+      </figure>
+    </div>
+
+    <div class="arm-note reveal">
+      <span>Sim-to-real · possibility only</span>
+      <p>Taking the arm from simulation to real hardware is <strong>only a possibility I've discovered so far</strong>. I'm still exploring what it would take. It isn't designed in as a committed next step, and nothing physical has been built.</p>
+    </div>
+  </div>
+</section>
+
 <!-- CURRENT DEVELOPMENT -->
 <section class="mt-section" id="next-steps">
   <div class="wrap">
@@ -485,6 +532,7 @@
           <li>Electronics and PCB design</li>
           <li>Simulation</li>
           <li>Autonomous software stack</li>
+          <li>Robot-arm research (simulation only)</li>
         </ul>
       </div>
       <div class="status-col next reveal">
@@ -526,6 +574,6 @@
   Designed &amp; built by <b>Daksh Gupta</b> · Virginia Tech ECE · 2026
 </footer>
 
-<script src="script.js?v=19ac31b"></script>
+<script src="script.js?v=12081412"></script>
 </body>
 </html>
