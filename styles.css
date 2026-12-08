@@ -909,3 +909,4 @@ html[data-theme="dark"]::before{
   color:var(--maroon-fg);border:1px solid var(--maroon-fg);border-radius:99px;padding:3px 10px;margin-bottom:8px;
 }
 @media(max-width:800px){.arm-warn{padding:20px 22px}}
+.arm-warn strong{font-weight:800;letter-spacing:.02em}
